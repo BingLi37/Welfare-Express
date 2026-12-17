@@ -164,6 +164,33 @@
         "max_shows": 0,
         "expires_at": "2030-12-31"
       }
+    },
+    {
+      "id": "sites-hub-2030-12",
+      "priority": 16,
+      "theme": "lime",
+      "hero": {
+        "title": "AI 导航合集",
+        "subtitle": "签到 · 免费额度一站找",
+        "brand": "网站推荐合集",
+        "badge": "导航站"
+      },
+      "title": "网站推荐合集",
+      "body": "收录上百个 AI 中转站与公益站，标注可签到、免费额度与连通状态，点开就能挑站注册。",
+      "cta": {
+        "label": "打开合集 →",
+        "url": "https://dcnz84uybah9.doubao.link/app/app_17kk73e56er"
+      },
+      "target": {
+        "missing_hosts": [],
+        "min_panel_age_h": 12,
+        "min_accounts": 1
+      },
+      "show": {
+        "cooldown_days": 1,
+        "max_shows": 0,
+        "expires_at": "2030-12-31"
+      }
     }
   ]
 }
